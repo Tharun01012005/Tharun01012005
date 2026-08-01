@@ -1,189 +1,152 @@
-```{=html}
-<h1 align="center">
-```
-Hi 👋, I'm Tharun M
-```{=html}
-</h1>
-```
-```{=html}
+
+<h1 align="center">Hi 👋, I'm Tharun M</h1>
+
+<h3 align="center">UI/UX Designer • Product Designer • Building Human-Centered Digital Experiences</h3>
+
+<p align="center">
+Designing clean, accessible and user-centered digital products with a strong focus on usability, visual hierarchy and modern design systems.
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Tharun01012005&style=for-the-badge&color=0e75b6"/>
+  <img src="https://img.shields.io/github/followers/Tharun01012005?style=for-the-badge"/>
+</p>
+
+---
+
+## 🚀 About Me
+
+I'm **Tharun M**, a final-year Information Technology student and aspiring **UI/UX Designer** who enjoys turning complex ideas into intuitive digital experiences.
+
+- 🎨 Designing modern web & mobile interfaces
+- 📐 Building scalable Design Systems
+- 🧠 Passionate about UX Research & Problem Solving
+- 📱 Responsive UI for Web & Mobile
+- 🤖 Exploring AI-powered design workflows
+- 🌱 Learning every day through real projects
+
+---
+
+## 💎 Design Philosophy
+
+> **Good design isn't just beautiful — it's intuitive, accessible and solves real user problems.**
+
+I believe every interface should be simple enough for first-time users while remaining powerful for returning users.
+
+---
+
+## 🛠 Design Toolkit
+
+| UI Design | AI Tools | Wireframing | Collaboration |
+|-----------|----------|-------------|---------------|
+| Figma | Relume AI | Balsamiq | FigJam |
+| Canva | Stitch AI | User Flows | Notion |
+| Photoshop | ChatGPT | Low-Fi Wireframes | Google Workspace |
+| Illustrator | Gemini | Information Architecture | Miro |
+
+---
+
+## 🎯 Core Skills
+
+### UX
+- User Research
+- Personas
+- Empathy Mapping
+- Journey Mapping
+- Information Architecture
+- Competitive Analysis
+- Heuristic Evaluation
+- Usability Testing
+- Accessibility
+
+### UI
+- Visual Design
+- Typography
+- Color Theory
+- Auto Layout
+- Components
+- Variants
+- Grid Systems
+- Responsive Design
+- Design Systems
+
+### Prototyping
+- Interactive Prototypes
+- Smart Animate
+- Micro Interactions
+- Clickable Flows
+
+---
+
+## 🚀 Featured Projects
+
+### 🎨 Personal Portfolio
+A premium portfolio inspired by modern SaaS websites with minimal aesthetics and responsive layouts.
+
+**Live:** https://tharun01.vercel.app
+
+---
+
+### 💄 House of Tharagai
+Responsive e-commerce website focused on user-friendly shopping experiences.
+
+**Live:** https://houseoftharagai.vercel.app/
+
+---
+
+### 🩸 Leukemia Disease Prediction
+Deep learning project using TensorFlow, Keras, EfficientNetB0 and ResNet50 for medical image classification.
+
+---
+
+## 🌍 Currently Exploring
+
+- AI for UI/UX
+- SaaS Dashboard Design
+- Product Design
+- Design Systems
+- Accessibility
+- Motion Design
+- Mobile UX
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Tharun01012005&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tharun01012005&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=Tharun01012005&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 🏆 Achievements
+
+- UI/UX Portfolio Development
+- Responsive Web Design Projects
+- Design System Practice
+- Deep Learning Academic Project
+- Continuous Learning & Design Exploration
+
+---
+
+## 🤝 Let's Connect
+
+- 🌐 Portfolio — https://tharun01.vercel.app
+- 💼 LinkedIn — https://www.linkedin.com/in/tharun-m01/
+- 💻 GitHub — https://github.com/Tharun01012005
+- 📧 Email — YOUR_EMAIL@gmail.com
+
+---
+
 <h3 align="center">
-```
-UI/UX Designer • Product Designer • Design Thinker
-```{=html}
+✨ "Design is not just what it looks like — it's how it works."
 </h3>
-```
-```{=html}
-<p align="center">
-```
-Creating user-centered digital experiences with clean interfaces,
-thoughtful interactions, and modern design systems.
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="https://img.shields.io/badge/UI%2FUX-Designer-blue?style=for-the-badge"/>`{=html}
-`<img src="https://img.shields.io/badge/Figma-Expert-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>`{=html}
-`<img src="https://img.shields.io/badge/Product-Design-black?style=for-the-badge"/>`{=html}
-`<img src="https://img.shields.io/badge/Responsive-Design-success?style=for-the-badge"/>`{=html}
-`<img src="https://img.shields.io/badge/Design-System-purple?style=for-the-badge"/>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img src="https://komarev.com/ghpvc/?username=Tharun01012005&color=blueviolet&style=flat-square"/>`{=html}
-`<img src="https://img.shields.io/github/followers/Tharun01012005?style=social"/>`{=html}
-`<img src="https://img.shields.io/github/stars/Tharun01012005?style=social"/>`{=html}
-```{=html}
-</p>
-```
-
-------------------------------------------------------------------------
-
-# 🚀 About Me
-
--   🎓 Final Year B.Tech Information Technology Student
--   🎨 Passionate UI/UX Designer focused on solving real-world problems
--   💡 Interested in Product Design, Design Systems & User Experience
--   📱 Designing responsive web and mobile applications
--   🌱 Currently learning advanced UX methodologies and AI-powered
-    design workflows
-
-------------------------------------------------------------------------
-
-# 💼 What I Do
-
--   UI Design
--   UX Design
--   Wireframing
--   High Fidelity UI
--   Interactive Prototyping
--   User Flows
--   Information Architecture
--   Responsive Design
--   Design Systems
--   UX Research
--   Usability Testing
-
-------------------------------------------------------------------------
-
-# 🛠️ Design Tools
-
-  Category        Tools
-  --------------- ---------------------------------------
-  UI Design       Figma, Canva
-  AI              Relume AI, Stitch AI, ChatGPT, Gemini
-  Wireframing     Balsamiq
-  Collaboration   FigJam, Notion, Google Workspace
-  Graphics        Adobe Photoshop, Adobe Illustrator
-
-------------------------------------------------------------------------
-
-# 🎯 Skills
-
-## UX
-
--   User Research
--   Personas
--   Empathy Mapping
--   User Journey Mapping
--   Information Architecture
--   Competitive Analysis
--   Heuristic Evaluation
--   Usability Testing
--   Design Thinking
-
-## UI
-
--   Typography
--   Color Theory
--   Auto Layout
--   Components
--   Variants
--   Grid Systems
--   Responsive Design
--   Design Systems
-
-## Prototyping
-
--   Interactive Prototypes
--   Smart Animate
--   Micro Interactions
-
-------------------------------------------------------------------------
-
-# 📂 Featured Projects
-
-## 🎨 Personal Portfolio
-
-Modern minimal portfolio with glassmorphism and responsive UI.
-
-🔗 https://tharun01.vercel.app
-
-## 💄 House of Tharagai
-
-Responsive e-commerce website for hair accessories.
-
-🔗 https://houseoftharagai.vercel.app/
-
-## 🩸 Leukemia Disease Prediction
-
-Deep learning based medical prediction system using TensorFlow, Keras,
-EfficientNetB0 and ResNet50.
-
-------------------------------------------------------------------------
-
-# 🌍 Currently Exploring
-
--   AI for UI/UX
--   SaaS Dashboard Design
--   Product Design
--   Accessibility
--   Mobile UX
-
-------------------------------------------------------------------------
-
-# 📊 GitHub Stats
-
-```{=html}
-<p align="center">
-```
-`<img height="170" src="https://github-readme-stats.vercel.app/api?username=Tharun01012005&show_icons=true&theme=tokyonight&hide_border=true"/>`{=html}
-`<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tharun01012005&layout=compact&theme=tokyonight&hide_border=true"/>`{=html}
-```{=html}
-</p>
-```
-
-------------------------------------------------------------------------
-
-# 🔥 GitHub Streak
-
-```{=html}
-<p align="center">
-```
-`<img src="https://streak-stats.demolab.com?user=Tharun01012005&theme=tokyonight&hide_border=true"/>`{=html}
-```{=html}
-</p>
-```
-
-------------------------------------------------------------------------
-
-# 📫 Connect With Me
-
--   💼 Portfolio: https://tharun01.vercel.app
--   💻 GitHub: https://github.com/Tharun01012005
--   💼 LinkedIn: https://www.linkedin.com/in/tharun-m01/
--   📧 Email: YOUR_EMAIL@gmail.com
-
-------------------------------------------------------------------------
-
-```{=html}
-<h3 align="center">
-```
-✨ Designing Experiences, Not Just Interfaces.
-```{=html}
-</h3>
-```
