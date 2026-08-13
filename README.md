@@ -1,121 +1,144 @@
-
 <h1 align="center">Hi 👋, I'm Tharun M</h1>
 
-<h3 align="center">UI/UX Designer • Product Designer • Building Human-Centered Digital Experiences</h3>
+<h3 align="center">UI/UX Designer • Creating User-Centered Digital Experiences</h3>
 
 <p align="center">
-Designing clean, accessible and user-centered digital products with a strong focus on usability, visual hierarchy and modern design systems.
+Detail-oriented UI/UX Designer focused on creating intuitive, responsive and visually engaging digital experiences through user-centered design and problem solving.
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Tharun01012005&style=for-the-badge&color=0e75b6"/>
-  <img src="https://img.shields.io/github/followers/Tharun01012005?style=for-the-badge"/>
-</p>
+
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-I'm **Tharun M**, a final-year Information Technology student and aspiring **UI/UX Designer** who enjoys turning complex ideas into intuitive digital experiences.
+I'm **Tharun M**, a UI/UX Designer with a strong foundation in user-centered design, visual design and problem solving.
 
-- 🎨 Designing modern web & mobile interfaces
-- 📐 Building scalable Design Systems
-- 🧠 Passionate about UX Research & Problem Solving
-- 📱 Responsive UI for Web & Mobile
-- 🤖 Exploring AI-powered design workflows
-- 🌱 Learning every day through real projects
+I enjoy transforming real-world problems into **simple, intuitive and engaging digital experiences**.
+
+* 🎨 Designing modern and user-friendly interfaces
+* 📐 Creating wireframes, user flows and prototypes
+* 🧩 Building reusable components and design systems
+* 📱 Designing responsive experiences across devices
+* 🧠 Applying UX principles to improve usability
+* 🤖 Exploring AI-assisted design workflows
+* 🚀 Continuously learning through real-world projects
 
 ---
 
-## 💎 Design Philosophy
+## 🎯 What I Do
 
-> **Good design isn't just beautiful — it's intuitive, accessible and solves real user problems.**
+### UX Design
 
-I believe every interface should be simple enough for first-time users while remaining powerful for returning users.
+* User Research
+* Empathy Mapping
+* User Flows
+* Wireframing
+* Prototyping
+* Problem Solving
+
+### UI Design
+
+* Visual Hierarchy
+* Responsive Design
+* Auto Layout
+* Design Systems
+* Reusable Components
+* Interface Design
+
+### Design Process
+
+**Research → Understand → Wireframe → Design → Prototype → Improve**
 
 ---
 
 ## 🛠 Design Toolkit
 
-| UI Design | AI Tools | Wireframing | Collaboration |
-|-----------|----------|-------------|---------------|
-| Figma | Relume AI | Balsamiq | FigJam |
-| Canva | Stitch AI | User Flows | Notion |
-| Photoshop | ChatGPT | Low-Fi Wireframes | Google Workspace |
-| Illustrator | Gemini | Information Architecture | Miro |
-
----
-
-## 🎯 Core Skills
-
-### UX
-- User Research
-- Personas
-- Empathy Mapping
-- Journey Mapping
-- Information Architecture
-- Competitive Analysis
-- Heuristic Evaluation
-- Usability Testing
-- Accessibility
-
-### UI
-- Visual Design
-- Typography
-- Color Theory
-- Auto Layout
-- Components
-- Variants
-- Grid Systems
-- Responsive Design
-- Design Systems
-
-### Prototyping
-- Interactive Prototypes
-- Smart Animate
-- Micro Interactions
-- Clickable Flows
+| Design Tools      | UI Skills           | UX Methods            |
+| ----------------- | ------------------- | --------------------- |
+| Figma             | Auto Layout         | User Research         |
+| Adobe Photoshop   | Design Systems      | Empathy Mapping       |
+| Adobe Illustrator | Reusable Components | User Flows            |
+| Canva             | Responsive Design   | Wireframing           |
+| Stitch            | Visual Hierarchy    | Prototyping           |
+| Framer            | Interface Design    | Usability Improvement |
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🎨 Personal Portfolio
-A premium portfolio inspired by modern SaaS websites with minimal aesthetics and responsive layouts.
+### 🤖 CareerConnect AI — Job Platform UX Case Study
 
-**Live:** https://tharun01.vercel.app
+Designed an AI-powered job platform focused on improving **job discovery and application tracking** through structured user flows and intuitive navigation.
 
----
-
-### 💄 House of Tharagai
-Responsive e-commerce website focused on user-friendly shopping experiences.
-
-**Live:** https://houseoftharagai.vercel.app/
+**Focus:**
+`UX Design` `User Flows` `Navigation` `AI Product Experience`
 
 ---
 
-### 🩸 Leukemia Disease Prediction
-Deep learning project using TensorFlow, Keras, EfficientNetB0 and ResNet50 for medical image classification.
+### 📊 CRM Dashboard — AI-Assisted UI/UX Design
+
+Created a data-driven CRM dashboard using **AI-assisted design workflows**, focusing on clarity, usability and efficient interface structuring.
+
+**Focus:**
+`Dashboard Design` `Data Visualization` `UI Design` `AI-Assisted Workflow`
 
 ---
 
-## 🌍 Currently Exploring
+### 💄 House of Tharagai — E-commerce UX Design
 
-- AI for UI/UX
-- SaaS Dashboard Design
-- Product Design
-- Design Systems
-- Accessibility
-- Motion Design
-- Mobile UX
+Designed and developed a seamless e-commerce experience with a strong focus on **product browsing, cart flow and checkout usability**.
+
+**Focus:**
+`E-commerce UX` `Responsive Design` `Product Experience` `Checkout Flow`
+
+🔗 **Live Project:** https://houseoftharagai.vercel.app/
+
+---
+
+## 🎨 Design Philosophy
+
+> **Design should be simple to understand, easy to use and meaningful to the people using it.**
+
+I focus on combining **usability, visual hierarchy and problem-solving** to create digital products that feel intuitive rather than complicated.
+
+---
+
+## 📚 Education
+
+### 🎓 B.Tech — Information Technology
+
+**Kongu Engineering College, Tamil Nadu**
+2023 – 2026 · **CGPA: 6.58**
+
+### 🎓 Diploma — Electronics & Communication Engineering
+
+**Kongu Polytechnic College, Tamil Nadu**
+2020 – 2023 · **89%**
+
+### 🏫 SSLC
+
+**Adharsh Vidhyalaya Matric Hr. Sec. School, Tamil Nadu**
+2019 – 2020 · **72.8%**
+
+---
+
+## 🌱 Currently Exploring
+
+* AI-Assisted UI/UX Design
+* Product Design
+* Design Systems
+* Responsive Interfaces
+* Modern Prototyping
+* UX Problem Solving
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Tharun01012005&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tharun01012005&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Tharun01012005&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tharun01012005&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
@@ -123,30 +146,24 @@ Deep learning project using TensorFlow, Keras, EfficientNetB0 and ResNet50 for m
 ## 🔥 GitHub Streak
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=Tharun01012005&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=Tharun01012005&theme=tokyonight&hide_border=true"/>
 </p>
-
----
-
-## 🏆 Achievements
-
-- UI/UX Portfolio Development
-- Responsive Web Design Projects
-- Design System Practice
-- Deep Learning Academic Project
-- Continuous Learning & Design Exploration
 
 ---
 
 ## 🤝 Let's Connect
 
-- 🌐 Portfolio — https://tharun01.vercel.app
-- 💼 LinkedIn — https://www.linkedin.com/in/tharun-m01/
-- 💻 GitHub — https://github.com/Tharun01012005
-- 📧 Email — YOUR_EMAIL@gmail.com
+<p align="center">
+
+🌐 **Portfolio** — https://tharun01.vercel.app
+💼 **LinkedIn** — https://www.linkedin.com/in/tharun-m01/
+💻 **GitHub** — https://github.com/Tharun01012005
+📧 **Email** — [tharun01012005@gmail.com](mailto:tharun01012005@gmail.com)
+
+</p>
 
 ---
 
 <h3 align="center">
-✨ "Design is not just what it looks like — it's how it works."
+✨ Designing experiences that are simple, intuitive and user-centered.
 </h3>
